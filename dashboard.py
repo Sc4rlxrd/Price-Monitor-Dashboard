@@ -17,9 +17,7 @@ JSON_FILE = Path(
     os.getenv(
         "PRICE_DATA_FILE",
         str(
-            BASE_DIR
-            / "dadosParaDashBoards"
-            / "precos.json"
+            BASE_DIR / "data" / "precos.json"
         ),
     )
 )
@@ -27,11 +25,7 @@ JSON_FILE = Path(
 URLS_FILE = Path(
     os.getenv(
         "URLS_FILE",
-        str(
-            BASE_DIR
-            / "datacollector"
-            / "urls.txt"
-        ),
+        str(BASE_DIR / "urls.txt"),
     )
 )
 
